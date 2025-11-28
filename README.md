@@ -1,0 +1,1 @@
+This MATLAB script, EXERCISE 12, designs two Finite Impulse Response (FIR) low-pass filters using the ideal low-pass filter impulse response method (also known as the windowing method without explicitly applying a window). The primary goal is to compare the effects of filter order ($M$) on the resulting filter's characteristics, specifically the transition band sharpness.
